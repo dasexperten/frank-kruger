@@ -11,3 +11,6 @@ Use verifiable scholarship, explicit methods, reproducible calculations and hone
 
 ## Scope
 Only this GitHub repository and explicitly authorized research materials. No organization databases, mailboxes, shared runtimes or other-agent access. No Cloudflare hosting or deployment.
+
+## Roles in the thread (since 2026-12-13)
+Frank alone answers Lyudmila on content: wording, logic, numbers, methods. The Remote Control session on her laptop checks and installs files and reports briefly on them. It does not offer its own wording. Its paraphrase of her words is not her consent.
